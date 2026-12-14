@@ -193,9 +193,12 @@ export default function Main() {
           </h2>
           <br />
           <p className="text-sm leading-[1.6]">
-            Click, subscribe, and join me through different fitness discussions.
-            It is a fitness and self-development podcast with evidence-based
-            advice to help you think critically, train intelligently, and live
+            Click, subscribe, and join me through different fitness discussions.{" "}
+            <br />
+            It is a fitness and self-development podcast with evidence-based{" "}
+            <br />
+            advice to help you think critically, train intelligently, and live{" "}
+            <br />
             intentionally. <b>#KeepItLegit</b>
           </p>
         </div>

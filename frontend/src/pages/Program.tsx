@@ -178,7 +178,8 @@ export default function Programs() {
                   You need to understand{" "}
                   <b>
                     what it actually takes to become a competent &amp; highly
-                    recommended fitness professional.
+                    recommended
+                    <br /> fitness professional.
                   </b>
                 </p>
                 <p className="mb-3 text-[0.9375rem] leading-[1.45]">
