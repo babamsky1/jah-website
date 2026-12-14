@@ -97,7 +97,7 @@ export default function Main() {
               </h3>
               <p className="text-sm text-muted md:min-h-[42px]">{p.text}</p>
               <Link
-                className="mt-3 block w-full bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:mt-2 md:inline-block md:w-auto"
+                className="mt-3 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:mt-2 md:inline-block md:w-auto"
                 to={p.href}
               >
                 {p.cta}

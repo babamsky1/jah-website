@@ -112,8 +112,12 @@ function Package(props: {
   tone: Tone;
 }) {
   return (
-    <div className={`${tones[props.tone].bg} rounded-2xl p-[22px] text-white`}>
-      <div className="text-[0.9375rem]">{props.name}</div>
+    <div
+      className={`${tones[props.tone].bg} flex flex-col rounded-2xl p-[22px] text-white md:min-h-[300px]`}
+    >
+      <div className="text-[0.9375rem] leading-snug md:min-h-[42px]">
+        {props.name}
+      </div>
       <div className="my-1.5 text-[2.25rem] font-bold">
         {props.price}
         {props.unit && (
@@ -122,7 +126,7 @@ function Package(props: {
       </div>
       <p className="text-xs leading-[1.5] md:min-h-[54px]">{props.blurb}</p>
       <a
-        className="mt-3 block w-full rounded-[10px] bg-ink px-[22px] py-2.5 text-center text-base font-semibold text-white hover:brightness-90"
+        className="mt-3 block w-full rounded-[10px] bg-ink px-[22px] py-2.5 text-center text-base font-semibold text-white hover:brightness-90 md:mt-auto"
         href={CONTACT}
       >
         Book your session
