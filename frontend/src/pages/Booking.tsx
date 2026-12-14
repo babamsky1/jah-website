@@ -160,7 +160,7 @@ export default function Book() {
 
       <main className="flex-1">
         {/* Hero */}
-        <section className="site-wrap pb-8 pt-14 md:pt-20">
+        <section className="site-wrap pb-6 pt-8 md:pb-8 md:pt-20">
           <div className="max-w-xl">
             <h1 className="mb-4 text-[clamp(2.25rem,5.5vw,3.5rem)] font-bold leading-[1.08] tracking-tight">
               Book a Session
@@ -173,10 +173,7 @@ export default function Book() {
         </section>
 
         {/* Step 1: Choose a service */}
-        <section
-          aria-labelledby="step-1-heading"
-          className="site-wrap mt-6"
-        >
+        <section aria-labelledby="step-1-heading" className="site-wrap mt-6">
           <div className="mb-5 flex items-center gap-2.5">
             <span className="flex h-6 w-6 items-center justify-center rounded-full bg-ink text-xs font-bold text-white">
               1
@@ -200,7 +197,7 @@ export default function Book() {
                   role="radio"
                   aria-checked={active}
                   onClick={() => setService(s.id)}
-                  className={`group relative flex flex-col justify-between rounded-2xl border bg-white p-6 text-left transition-all ${
+                  className={`group relative flex flex-col justify-between rounded-2xl border bg-white p-5 text-left transition-all md:p-6 ${
                     active
                       ? `${s.borderActive} shadow-sm`
                       : "border-ink/15 hover:border-ink/30"
@@ -239,9 +236,9 @@ export default function Book() {
         {/* Step 2: Form & Process */}
         <section
           aria-labelledby="step-2-heading"
-          className="site-wrap mt-16"
+          className="site-wrap mt-10 md:mt-16"
         >
-          <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-[1.35fr_1fr]">
+          <div className="grid grid-cols-1 items-start gap-8 md:gap-12 lg:grid-cols-[1.35fr_1fr]">
             <div>
               <div className="mb-6 flex items-center gap-2.5">
                 <span className="flex h-6 w-6 items-center justify-center rounded-full bg-ink text-xs font-bold text-white">
@@ -255,7 +252,7 @@ export default function Book() {
               {sent ? (
                 <div
                   role="status"
-                  className="rounded-2xl border border-brand/25 bg-white p-8 text-center"
+                  className="rounded-2xl border border-brand/25 bg-white p-6 text-center md:p-8"
                 >
                   <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-brand text-white">
                     <CheckIcon className="h-6 w-6" />
@@ -407,7 +404,7 @@ export default function Book() {
         {/* FAQ */}
         <section
           aria-labelledby="faq-heading"
-          className="site-wrap mb-20 mt-20 max-w-3xl"
+          className="site-wrap mb-14 mt-14 max-w-3xl md:mb-20 md:mt-20"
         >
           <div className="mb-8 text-center">
             <h2 id="faq-heading" className="text-2xl font-bold md:text-3xl">
@@ -427,13 +424,13 @@ export default function Book() {
                     type="button"
                     aria-expanded={isOpen}
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
-                    className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left font-semibold transition hover:text-brand"
+                    className="flex w-full items-center justify-between gap-4 px-4 py-4 text-left font-semibold md:px-6 transition hover:text-brand"
                   >
                     <span>{item.q}</span>
                     <ChevronDown open={isOpen} />
                   </button>
                   {isOpen && (
-                    <div className="px-6 pb-5 pt-0.5 text-sm leading-relaxed text-muted">
+                    <div className="px-4 pb-5 pt-0.5 text-sm leading-relaxed text-muted md:px-6">
                       {item.a}
                     </div>
                   )}

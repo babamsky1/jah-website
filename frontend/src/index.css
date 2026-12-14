@@ -15,21 +15,34 @@
   --layout-max: 100%;
 }
 
+/* Mobile first: full width on phones (e.g. 393px), 60% from tablet up. */
 @utility site-wrap {
   margin-inline: auto;
-  width: 80%;
+  width: 100%;
   max-width: var(--layout-max);
-  padding-inline: 1.5rem;
+  padding-inline: 1.25rem;
+
+  @media (min-width: 768px) {
+    width: 60%;
+    padding-inline: 1.5rem;
+  }
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    font-size: 112.5%;
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      font-size: 112.5%;
+    }
   }
 
   body {
-    @apply m-0 bg-white text-ink antialiased;
+    @apply m-0 overflow-x-hidden bg-white text-ink antialiased;
   }
 
   a {

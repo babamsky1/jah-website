@@ -120,7 +120,7 @@ function Package(props: {
           <span className="text-sm font-normal"> {props.unit}</span>
         )}
       </div>
-      <p className="min-h-[54px] text-xs leading-[1.5]">{props.blurb}</p>
+      <p className="text-xs leading-[1.5] md:min-h-[54px]">{props.blurb}</p>
       <a
         className="mt-3 block w-full rounded-[10px] bg-ink px-[22px] py-2.5 text-center text-base font-semibold text-white hover:brightness-90"
         href={CONTACT}
@@ -162,7 +162,7 @@ export default function Beyond() {
       <Header active="Beyond" />
 
       {/* Hero */}
-      <section className="site-wrap grid grid-cols-1 items-center gap-12 overflow-hidden pt-5 md:grid-cols-2">
+      <section className="site-wrap grid grid-cols-1 items-center gap-6 overflow-hidden pt-4 md:gap-12 md:grid-cols-2 md:pt-5">
         <div>
           <h1 className="mb-4 text-[clamp(2.375rem,6vw,3.75rem)] font-semibold leading-[1.05]">
             Speaking &amp; Workshop Engagements
@@ -175,12 +175,12 @@ export default function Beyond() {
         <img
           src={crowdImg}
           alt="Coach Jah speaking"
-          className="hidden max-h-[420px] w-full object-contain md:block"
+          className="max-h-[240px] w-full object-contain md:max-h-[420px]"
         />
       </section>
 
       {/* The Real Score */}
-      <section className="site-wrap mt-14 grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+      <section className="site-wrap mt-10 md:mt-14 grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
         <div className="text-[0.9375rem] leading-[1.7]">
           <h2 className="text-[1.625rem] font-semibold">The Real Score</h2>
           <p className="mb-4">
@@ -211,7 +211,7 @@ export default function Beyond() {
       </section>
 
       {/* Expertise */}
-      <section className="site-wrap mt-14 grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+      <section className="site-wrap mt-10 md:mt-14 grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
         <img
           src={workshopImg}
           alt="Workshop session"
@@ -237,7 +237,7 @@ export default function Beyond() {
       </section>
 
       {/* Engagement packages */}
-      <section className="site-wrap mt-[72px]">
+      <section className="site-wrap mt-12 md:mt-[72px]">
         <h2 className="text-center text-2xl font-semibold">
           Engagement Packages
         </h2>
@@ -324,7 +324,7 @@ export default function Beyond() {
           </div>
         </div>
 
-        <h3 className="mb-6 mt-16 text-center text-[1.75rem] font-normal">
+        <h3 className="mb-6 mt-12 text-center text-[1.75rem] font-normal md:mt-16">
           Online Engagements
         </h3>
         <div className="mx-auto grid max-w-[800px] grid-cols-1 items-start gap-6 md:grid-cols-2">
@@ -380,7 +380,7 @@ export default function Beyond() {
       </section>
 
       {/* How it works */}
-      <section className="site-wrap mt-[72px]">
+      <section className="site-wrap mt-12 md:mt-[72px]">
         <h2 className="mb-8 text-center text-[1.75rem] font-semibold">
           How It Works
         </h2>
@@ -426,8 +426,8 @@ export default function Beyond() {
       </section>
 
       {/* CTA */}
-      <section className="site-wrap mt-[72px] grid grid-cols-1 items-center gap-12 md:grid-cols-2">
-        <h2 className="text-[clamp(2.125rem,5vw,3.25rem)] font-medium leading-[1.1]">
+      <section className="site-wrap mt-12 md:mt-[72px] grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+        <h2 className="text-[clamp(1.875rem,5vw,3.25rem)] font-medium leading-[1.1]">
           Looking for a Fitness &amp; Athletic Performance Resource Person?
         </h2>
         <div className="text-[0.9375rem] leading-[1.6]">
@@ -438,7 +438,7 @@ export default function Beyond() {
             <b>Let's build a session that makes Exercise Science practical.</b>
           </p>
           <a
-            className="inline-block rounded-[10px] bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
+            className="block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:inline-block md:w-auto"
             href={CONTACT}
           >
             Let's Discuss

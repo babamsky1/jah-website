@@ -97,14 +97,14 @@ const SOCIALS: {
 
 export default function Footer() {
   return (
-    <footer className="mt-20 bg-ink text-white">
-      <div className="site-wrap py-12">
+    <footer className="mt-14 bg-ink text-white md:mt-20">
+      <div className="site-wrap py-10 md:py-12">
         <div className="mb-6 flex items-center gap-2.5 text-[1.625rem] font-bold">
           <img src={logo1} alt="" className="h-9 w-auto object-contain" />
           Jah Agcaoili
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_1fr_1.3fr]">
-          <div className="flex items-start gap-3">
+          <div className="flex flex-wrap items-start gap-3">
             {SOCIALS.map((s) => (
               <a
                 key={s.label}
@@ -112,13 +112,13 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={s.label}
-                className="grid h-[34px] w-[34px] place-items-center rounded-full bg-brand text-white hover:brightness-90"
+                className="grid h-10 w-10 place-items-center md:h-[34px] md:w-[34px] rounded-full bg-brand text-white hover:brightness-90"
               >
                 {s.icon}
               </a>
             ))}
           </div>
-          <ul className="m-0 list-none p-0 text-sm leading-8">
+          <ul className="m-0 list-none p-0 text-sm leading-9 md:leading-8">
             <li>
               <Link to="/">Home</Link>
             </li>
@@ -165,15 +165,15 @@ export default function Footer() {
               Message
               <textarea className={`${field} h-[90px]`} name="message" />
             </label>
-            <div className="mt-2 text-right">
-              <button className="rounded-[10px] bg-brand px-3.5 py-2 text-xs font-semibold text-white hover:brightness-90">
+            <div className="mt-3 md:mt-2 md:text-right">
+              <button className="w-full rounded-[10px] bg-brand px-3.5 py-3 text-sm font-semibold text-white hover:brightness-90 md:w-auto md:py-2 md:text-xs">
                 Send Message
               </button>
             </div>
           </form>
         </div>
       </div>
-      <div className="bg-brand py-2 text-center text-[0.6875rem] tracking-[0.3em]">
+      <div className="bg-brand px-4 py-2 text-center text-[0.6875rem] tracking-[0.15em] md:tracking-[0.3em]">
         Jah Agcaoili Copyright © 2026
       </div>
     </footer>

@@ -1,8 +1,8 @@
+import { Link } from "react-router-dom";
 import crowdImg from "../assets/crowd.jpg";
 import workshopImg from "../assets/workshop.jpg";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
-import { Link } from "react-router-dom";
 
 /* ---------- Assets & Links ---------- */
 const CONTACT = "mailto:REPLACE_ME@example.com";
@@ -135,7 +135,7 @@ export default function About() {
 
       <main className="flex-1">
         {/* Hero */}
-        <section className="site-wrap pb-12 pt-14 md:pt-20">
+        <section className="site-wrap pb-8 pt-8 md:pb-12 md:pt-20">
           <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
             <div>
               <h1 className="mb-5 text-[clamp(2.375rem,5.5vw,3.75rem)] font-bold leading-[1.06] tracking-tight">
@@ -145,15 +145,15 @@ export default function About() {
                 I help people understand their bodies, train smarter, and make
                 fitness decisions they can actually stick with.
               </p>
-              <div className="mt-7 flex flex-wrap items-center gap-3">
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center md:mt-7">
                 <Link
-                  className="inline-block rounded-[10px] bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
+                  className="block rounded-[10px] text-center sm:inline-block bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
                   to="/booking"
                 >
                   Book a Session
                 </Link>
                 <Link
-                  className="inline-block rounded-[10px] border border-ink/15 bg-white px-[22px] py-3 text-base font-semibold text-ink hover:border-ink/30"
+                  className="block rounded-[10px] text-center sm:inline-block border border-ink/15 bg-white px-[22px] py-3 text-base font-semibold text-ink hover:border-ink/30"
                   to="/programs"
                 >
                   Explore Programs
@@ -180,7 +180,7 @@ export default function About() {
 
         {/* My Story */}
         <section className="site-wrap mt-10">
-          <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+          <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
             {/* Workshop / Action Image Slot */}
             <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl border border-ink/15 bg-white">
               {ACTION_SRC ? (
@@ -222,7 +222,7 @@ export default function About() {
         </section>
 
         {/* What I Believe */}
-        <section className="site-wrap mt-20">
+        <section className="site-wrap mt-14 md:mt-20">
           <div className="mb-8 text-center">
             <h2 className="text-2xl font-bold md:text-3xl">What I Believe</h2>
           </div>
@@ -245,9 +245,9 @@ export default function About() {
         </section>
 
         {/* Background & Focus Areas */}
-        <section className="site-wrap mt-20">
+        <section className="site-wrap mt-14 md:mt-20">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-            <div className="rounded-2xl border border-ink/15 bg-white p-7">
+            <div className="rounded-2xl border border-ink/15 bg-white p-5 md:p-7">
               <h2 className="mb-5 text-xl font-bold">My Background</h2>
               <ul className="space-y-3.5 text-sm leading-relaxed text-muted">
                 {CREDENTIALS.map((c) => (
@@ -259,7 +259,7 @@ export default function About() {
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-ink/15 bg-white p-7">
+            <div className="rounded-2xl border border-ink/15 bg-white p-5 md:p-7">
               <h2 className="mb-5 text-xl font-bold">What I Work On</h2>
               <ul className="space-y-3.5 text-sm leading-relaxed text-muted">
                 {FOCUS_AREAS.map((item) => (
@@ -274,7 +274,7 @@ export default function About() {
         </section>
 
         {/* Ways to Work Together */}
-        <section className="site-wrap mt-20">
+        <section className="site-wrap mt-14 md:mt-20">
           <div className="mb-8 text-center">
             <h2 className="text-2xl font-bold md:text-3xl">
               Ways to Work Together
@@ -321,8 +321,8 @@ export default function About() {
         </section>
 
         {/* CTA */}
-        <section className="site-wrap mb-20 mt-20">
-          <div className="grid grid-cols-1 items-center gap-8 rounded-2xl border border-ink/15 bg-white p-8 md:grid-cols-2 md:p-12">
+        <section className="site-wrap mb-14 mt-14 md:mb-20 md:mt-20">
+          <div className="grid grid-cols-1 items-center gap-6 rounded-2xl border border-ink/15 bg-white p-6 md:grid-cols-2 md:gap-8 md:p-12">
             <h2 className="text-[clamp(2rem,4.5vw,3rem)] font-bold leading-[1.1] tracking-tight">
               Ready to train smarter?
             </h2>
@@ -333,7 +333,7 @@ export default function About() {
               </p>
               <div className="pt-1">
                 <a
-                  className="inline-block rounded-[10px] bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
+                  className="block rounded-[10px] text-center sm:inline-block bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
                   href={CONTACT}
                 >
                   Let&apos;s Talk

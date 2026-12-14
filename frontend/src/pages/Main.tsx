@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import bodyTransformationImg from "../assets/bodyTransformation1.png";
 import meetImg from "../assets/meet.jpg";
 import performanceImg from "../assets/performance.jpg";
@@ -6,7 +7,6 @@ import spotifyIcon from "../assets/spotify.png";
 import trainerCourseImg from "../assets/trainerCourse.jpg";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
-import { Link } from "react-router-dom";
 
 /* ---------- Assets ---------- */
 const IMG = {
@@ -48,10 +48,10 @@ export default function Main() {
       <Header active="Home" />
 
       {/* Hero */}
-      <section className="relative flex min-h-[480px] items-center overflow-hidden md:min-h-[600px]">
+      <section className="relative flex flex-col overflow-hidden pt-4 md:min-h-[600px] md:flex-row md:items-center md:pt-0">
         {/* Coach photo */}
         <img
-          className="absolute bottom-0 right-[-10%] z-[1] h-full w-auto max-w-full object-contain object-bottom opacity-30 md:right-[max(2%,calc((100vw-1100px)/2))] md:max-w-[55%] md:opacity-100"
+          className="order-2 mx-auto mt-6 h-[320px] w-auto max-w-full object-contain object-bottom md:absolute md:bottom-0 md:right-[max(2%,calc((100vw-1100px)/2))] md:z-[1] md:mx-0 md:mt-0 md:h-full md:max-w-[55%]"
           src={IMG.hero}
           alt="Coach Jah"
         />
@@ -65,13 +65,13 @@ export default function Main() {
             <br />
             covered
           </h1>
-          <p className="max-w-[380px] text-[0.9375rem] leading-[1.5]">
+          <p className="max-w-[380px] text-[0.9375rem] font-semibold leading-[1.5]">
             Evidence-based fitness coaching that fits into your personal rhythm,
             offering gentle guidance that makes progress feel grounded and
             doable.
           </p>
           <Link
-            className="inline-block rounded-[10px] bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
+            className="mt-4 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:mt-2 md:inline-block md:w-auto"
             to="/booking"
           >
             Book a session
@@ -80,7 +80,7 @@ export default function Main() {
       </section>
 
       {/* Programs */}
-      <section className="site-wrap mt-[60px]">
+      <section className="site-wrap mt-10 md:mt-[60px]">
         <h2 className="mb-8 text-center text-[1.75rem] font-semibold">
           Program Courses
         </h2>
@@ -90,14 +90,14 @@ export default function Main() {
               <img
                 src={p.img}
                 alt=""
-                className="aspect-[1/1.1] w-full rounded-[24px] bg-[#9fd6de] object-cover"
+                className="aspect-[4/3] w-full rounded-[24px] bg-[#9fd6de] object-cover md:aspect-[1/1.1]"
               />
               <h3 className="mb-1.5 mt-4 text-[1.125rem] font-semibold">
                 {p.title}
               </h3>
-              <p className="min-h-[42px] text-sm text-muted">{p.text}</p>
+              <p className="text-sm text-muted md:min-h-[42px]">{p.text}</p>
               <Link
-                className="mt-2 inline-block rounded-[10px] bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
+                className="mt-3 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:mt-2 md:inline-block md:w-auto"
                 to={p.href}
               >
                 {p.cta}
@@ -108,7 +108,7 @@ export default function Main() {
       </section>
 
       {/* Coach */}
-      <section className="site-wrap mt-20 grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+      <section className="site-wrap mt-14 grid grid-cols-1 items-center gap-8 md:mt-20 md:grid-cols-2 md:gap-12">
         <img
           src={IMG.coach}
           alt="Jah Agcaoili"
@@ -134,12 +134,12 @@ export default function Main() {
       </section>
 
       {/* Stats */}
-      <section className="site-wrap mt-[60px] flex flex-wrap justify-center">
+      <section className="site-wrap mt-10 grid grid-cols-2 gap-y-3 text-center md:mt-[60px] md:flex md:flex-wrap md:justify-center">
         {["Trainer", "Lecturer", "50+ programs created", "Podcast host"].map(
           (s) => (
             <div
               key={s}
-              className="border-l-0 px-4 py-1.5 text-xl first:border-l-0 md:border-l-2 md:px-10 md:first:border-l-0"
+              className="px-2 py-1.5 text-base md:border-l-2 md:px-10 md:text-xl md:first:border-l-0"
             >
               {s}
             </div>
@@ -148,20 +148,21 @@ export default function Main() {
       </section>
 
       {/* Speaking */}
-      <section className="site-wrap mt-20">
+      <section className="site-wrap mt-14 md:mt-20">
         <h2 className="mb-8 text-center text-[1.75rem] font-semibold">
           Think Differently about Fitness
         </h2>
-        <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+        <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
           <div>
             <h3 className="text-[1.625rem] font-semibold">
-              Speaking &amp; Workshop Engagements
+              Speaking &amp; Workshop <br /> Engagements
             </h3>
             <p className="text-sm leading-[1.6]">
               Don't just give your audience more information.
               <br />
               <b>Give them better ways to think.</b>
             </p>
+            <br />
             <p className="text-sm leading-[1.6]">
               I speak and conduct workshops on Exercise Science, fitness, sports
               performance, coaching, and evidence-based practice, with a focus
@@ -170,7 +171,7 @@ export default function Main() {
               there.
             </p>
             <Link
-              className="mt-4 inline-block rounded-[10px] bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
+              className="mt-4 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:inline-block md:w-auto"
               to="/beyond"
             >
               Schedule now
@@ -185,11 +186,12 @@ export default function Main() {
       </section>
 
       {/* Podcast */}
-      <section className="site-wrap mt-20 grid grid-cols-1 items-center gap-12 border-t border-[#ccc] pt-12 md:grid-cols-2">
+      <section className="site-wrap mt-14 grid grid-cols-1 items-center gap-8 border-t border-[#ccc] pt-10 md:mt-20 md:grid-cols-2 md:gap-12 md:pt-12">
         <div>
           <h2 className="text-[1.625rem] font-semibold">
             Keep it Legit with Jah
           </h2>
+          <br />
           <p className="text-sm leading-[1.6]">
             Click, subscribe, and join me through different fitness discussions.
             It is a fitness and self-development podcast with evidence-based
