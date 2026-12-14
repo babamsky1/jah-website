@@ -274,7 +274,7 @@ export default function Programs() {
                   It's about giving you CLARITY.
                 </p>
               </div>
-              <div className="relative overflow-hidden rounded-[20px] bg-[#ddd] md:col-span-6">
+              <div className="relative overflow-hidden bg-[#ddd] md:col-span-6">
                 <img
                   className="aspect-[4/3] w-full object-cover"
                   src={meetPhoto}
@@ -286,7 +286,7 @@ export default function Programs() {
 
             {/* What we'll work on */}
             <section className="site-wrap mt-12 md:mt-16 grid grid-cols-1 items-center gap-10 md:grid-cols-12 md:gap-12">
-              <div className="relative order-2 overflow-hidden rounded-[20px] bg-[#ddd] md:order-1 md:col-span-6">
+              <div className="relative order-2 overflow-hidden bg-[#ddd] md:order-1 md:col-span-6">
                 <img
                   className="aspect-[4/3] w-full object-cover"
                   src={meetPhoto}

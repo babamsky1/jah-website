@@ -90,14 +90,14 @@ export default function Main() {
               <img
                 src={p.img}
                 alt=""
-                className="aspect-[4/3] w-full rounded-[24px] bg-[#9fd6de] object-cover md:aspect-[1/1.1]"
+                className="aspect-[4/3] w-full bg-[#9fd6de] object-cover md:aspect-[1/1.1]"
               />
               <h3 className="mb-1.5 mt-4 text-[1.125rem] font-semibold">
                 {p.title}
               </h3>
               <p className="text-sm text-muted md:min-h-[42px]">{p.text}</p>
               <Link
-                className="mt-3 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:mt-2 md:inline-block md:w-auto"
+                className="mt-3 block w-full bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:mt-2 md:inline-block md:w-auto"
                 to={p.href}
               >
                 {p.cta}
@@ -112,7 +112,7 @@ export default function Main() {
         <img
           src={IMG.coach}
           alt="Jah Agcaoili"
-          className="aspect-square w-full rounded-[24px] bg-[#ddd] object-cover"
+          className="aspect-square w-full bg-[#ddd] object-cover"
         />
         <div>
           <h2 className="text-[1.75rem] font-semibold">Meet your Coach</h2>
@@ -180,7 +180,7 @@ export default function Main() {
           <img
             src={IMG.speaking}
             alt="Coach Jah speaking at an event"
-            className="aspect-[16/10] w-full rounded-lg bg-[#ddd] object-cover"
+            className="aspect-[16/10] w-full bg-[#ddd] object-cover"
           />
         </div>
       </section>

@@ -206,7 +206,7 @@ export default function Beyond() {
         <img
           src={crowdImg}
           alt="Speaking event audience"
-          className="aspect-[4/3] w-full rounded-[20px] bg-[#ddd] object-cover"
+          className="aspect-[4/3] w-full bg-[#ddd] object-cover"
         />
       </section>
 
@@ -215,7 +215,7 @@ export default function Beyond() {
         <img
           src={workshopImg}
           alt="Workshop session"
-          className="aspect-[4/3] w-full rounded-lg bg-[#ddd] object-cover"
+          className="aspect-[4/3] w-full bg-[#ddd] object-cover"
         />
         <div className={small}>
           <h2 className="text-[1.5rem] font-semibold">My Areas of Expertise</h2>

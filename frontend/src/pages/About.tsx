@@ -162,7 +162,7 @@ export default function About() {
             </div>
 
             {/* Portrait / Crowd Image Slot */}
-            <div className="mx-auto aspect-[4/5] w-full max-w-[400px] overflow-hidden rounded-2xl border border-ink/15 bg-white">
+            <div className="mx-auto aspect-[4/5] w-full max-w-[400px] overflow-hidden border border-ink/15 bg-white">
               {PORTRAIT_SRC ? (
                 <img
                   src={PORTRAIT_SRC}
@@ -182,7 +182,7 @@ export default function About() {
         <section className="site-wrap mt-10">
           <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
             {/* Workshop / Action Image Slot */}
-            <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl border border-ink/15 bg-white">
+            <div className="aspect-[4/3] w-full overflow-hidden border border-ink/15 bg-white">
               {ACTION_SRC ? (
                 <img
                   src={ACTION_SRC}
