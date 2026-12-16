@@ -148,9 +148,6 @@ export default function Footer() {
             <li>
               <Link to="/beyond">Beyond</Link>
             </li>
-            <li>
-              <Link to="/booking">Book a Session</Link>
-            </li>
           </ul>
           <form onSubmit={(e) => e.preventDefault()}>
             <label className={label}>

@@ -143,7 +143,7 @@ export default function Programs() {
                 <Link
                   id="book"
                   className="mt-6 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-[1.125rem] font-semibold text-white hover:brightness-90 md:inline-block md:w-auto"
-                  to="/booking"
+                  to="/programs"
                 >
                   Book a session
                 </Link>
@@ -197,7 +197,7 @@ export default function Programs() {
                 <Link
                   id="book"
                   className="mt-6 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-[1.125rem] font-semibold text-white hover:brightness-90 md:inline-block md:w-auto"
-                  to="/booking"
+                  to="/programs"
                 >
                   Book a session
                 </Link>
@@ -221,9 +221,6 @@ export default function Programs() {
             <section className="site-wrap relative overflow-hidden pt-6">
               <div className="relative grid grid-cols-1 items-center gap-8 md:grid-cols-12">
                 <div className="relative z-10 py-6 md:col-span-6 md:py-10">
-                  <p className="mb-2 text-lg font-semibold text-[#00a8c6] md:text-xl">
-                    Jah Agcaoili
-                  </p>
                   <h1 className="mb-4 max-w-[520px] text-[clamp(2.25rem,5.5vw,3.75rem)] font-bold leading-[1.05] tracking-tight">
                     Fitness &amp; Performance Strategy Session
                   </h1>
@@ -901,7 +898,7 @@ export default function Programs() {
                 </p>
                 <Link
                   className="mt-5 inline-block rounded-[8px] bg-[#00a8c6] px-6 py-3 text-base font-semibold text-white hover:brightness-90"
-                  to="/booking"
+                  to="/programs"
                 >
                   Book a session
                 </Link>

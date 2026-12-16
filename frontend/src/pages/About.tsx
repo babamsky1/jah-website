@@ -148,7 +148,7 @@ export default function About() {
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center md:mt-7">
                 <Link
                   className="block rounded-[10px] text-center sm:inline-block bg-brand px-[22px] py-3 text-base font-semibold text-white hover:brightness-90"
-                  to="/booking"
+                  to="/programs"
                 >
                   Book a Session
                 </Link>

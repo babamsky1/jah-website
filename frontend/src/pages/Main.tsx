@@ -72,7 +72,7 @@ export default function Main() {
           </p>
           <Link
             className="mt-4 block w-full rounded-[10px] bg-brand px-[22px] py-3 text-center text-base font-semibold text-white hover:brightness-90 md:mt-2 md:inline-block md:w-auto"
-            to="/booking"
+            to="/programs"
           >
             Book a session
           </Link>

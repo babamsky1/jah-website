@@ -74,7 +74,7 @@ export default function Header({ active }: { active: string }) {
             </NavLink>
           ))}
           <Link
-            to="/booking"
+            to="/programs"
             className="rounded-[10px] bg-brand px-4 py-2 text-[0.8125rem] font-semibold tracking-normal text-white normal-case hover:brightness-90"
           >
             Book a Session
@@ -106,13 +106,6 @@ export default function Header({ active }: { active: string }) {
               {label}
             </NavLink>
           ))}
-          <Link
-            to="/booking"
-            onClick={() => setMenuOpen(false)}
-            className="mt-3 block w-full rounded-[10px] bg-brand px-4 py-3.5 text-center text-base font-semibold text-white hover:brightness-90"
-          >
-            Book a Session
-          </Link>
         </nav>
       )}
     </header>
